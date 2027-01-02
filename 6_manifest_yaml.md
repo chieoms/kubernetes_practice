@@ -59,4 +59,8 @@ kubectl explain deployment.spec
 kubectl explain service.spec
 kubectl explain pod.spec.containers
 ```
+  
+
+<- [kubeconfig](./5_kubeconfig.md)
+
 end.
